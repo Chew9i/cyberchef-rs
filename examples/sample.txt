@@ -1,0 +1,12 @@
+User login from 192.168.1.10
+Connection established with 8.8.8.8
+Backup server: 10.0.0.5
+
+Visit https://www.rust-lang.org
+Documentation: https://doc.rust-lang.org/book/
+Homepage: http://example.com
+
+Contact:
+alice@example.com
+bob.smith@company.org
+admin@cyberchef.rs
